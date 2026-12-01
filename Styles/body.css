@@ -1,0 +1,23 @@
+*{
+  font-family: 'Bromello', cursive;
+  margin: 1px;
+}
+
+/* body{
+  background: linear-gradient(to right,#C2F1ED,#F7D1DD); 
+  background: conic-gradient(#F4F4F9,#F4F4F9, ); 
+ } */
+
+.footer{
+  background: linear-gradient(to right,#F7D1DD,#C2F1ED);
+  margin: 0px;
+  display: flex;
+  text-align: center;
+  width: 100%;
+}
+
+.footer-text{
+  font-size: 10px;
+  margin: auto;
+  padding: 10px;
+}

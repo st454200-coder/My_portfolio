@@ -1,0 +1,68 @@
+.projects-section {
+  width: 100%;
+  height: auto;
+  display: flex;
+  
+  /* justify-content: center;
+  align-items: center; */
+  flex-direction: column;
+  /* margin-top: 20px; */
+}
+
+.project-heading {
+  font-size: 50px;
+  width: 100%;
+  /* margin-top: 20px; */
+  margin-bottom: 5px;
+}
+
+.project-container {
+  display: flex;
+  justify-content: space-between;
+  
+  /* flex-direction: column; */
+  flex-wrap: wrap;
+  column-gap: 20px;
+  row-gap: 20px;
+  width: 100%;
+  margin-top: 20px;
+  /* justify-content: center; */
+}
+
+.project-card {
+  width: 30%;
+  max-width: 32%;
+  height: auto;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background: linear-gradient(to left,#f7eaee,#C2F1ED);
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-title{
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  padding: 5px;
+}
+
+.project-image {
+  width: 96%;
+  height: auto;
+  border-radius: 20px;
+  padding: 5px;
+  border: 1px solid #ccc;
+}
+
+.project-description {
+  padding: 10px;
+  font-size: 18px;
+  color: #333;
+}
+

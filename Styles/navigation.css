@@ -1,0 +1,58 @@
+.header-section{
+  display: flex;
+  margin-top: 0px;
+  height: 40px;
+}
+
+.header-section{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    /* background-color: transparent;*/
+    background: linear-gradient(to right,#C2F1ED,#F7D1DD) ;
+    opacity: 0.9;
+    z-index: 1000;
+}
+
+.logo-container{
+  display: flex;
+  /* width: 33%; */
+}
+.new-button{
+  max-width: 50%;
+  min-width: 17%;
+}
+.button-container{
+  width: 50%;
+  display:flex;
+
+  justify-content: flex-end;
+  margin-left: 17%;
+}
+
+.nav-button{
+  background-color: transparent;
+  border: none;
+  width: 33%;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.logo-image{
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+
+.nav-button:hover{
+  color: grey;
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.nav-button:active{
+  background-color: #b1cbcc;
+}
